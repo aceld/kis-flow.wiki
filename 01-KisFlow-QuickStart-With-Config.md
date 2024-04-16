@@ -16,7 +16,9 @@
 
 ## Flow
 
-![yuque_diagram (1)](https://github.com/aceld/kis-flow/assets/7778936/fbbd95ab-adb1-4972-bf41-fe644a342fd8)
+
+<img width="500px" src="https://github.com/aceld/kis-flow/assets/7778936/fbbd95ab-adb1-4972-bf41-fe644a342fd8" />
+
 
 ## Config
 
