@@ -243,7 +243,7 @@ Registering FaaS can only be executed once in a process.
 Parameter 1: FunctionName, same as fname defined in the configuration file.
 Parameter 2: FaaS function name.
 
-### FaaS
+## 6. FaaS
 
 Using the following Function configuration as an example:
 
@@ -262,7 +262,7 @@ option:
         country: China
 ```
 
-### 5.3 Retrieve Function Configuration Information in FaaS
+### 6.1 Retrieve Function Configuration Information in FaaS
 > faas_stu_score_avg.go
 ```go
 package main
@@ -300,7 +300,7 @@ func AvgStuScore(ctx context.Context, flow kis.Flow, rows []*AvgStuScoreIn) erro
 	return nil
 }
 ```
-### 5.5 Retrieve Function Instance in FaaS
+### 6.2 Retrieve Function Instance in FaaS
 Get Function Instance
 
 > faas_stu_score_avg.go
