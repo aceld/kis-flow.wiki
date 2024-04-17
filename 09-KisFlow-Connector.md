@@ -274,7 +274,7 @@ type StuScore3 struct {
 }
 ```
 
-### 5.4.1 Connector Init
+#### 5.4.1 Connector Init
 The Connector defined in this project: `Score12Cache`, is a link resource associated with Redis. This Connector needs to provide an initialization method for starting KisFlow to initialize the connection.
 
 > conn_init.go
