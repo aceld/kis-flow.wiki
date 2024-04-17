@@ -171,8 +171,7 @@ type Function interface {
 ## Function & FaaS
 FaaS is a computational callback method function bound to a Function. The relationship between FaaS and Function is:
 
-
-![yuque_mind](https://github.com/aceld/kis-flow/assets/7778936/197df667-236a-43fc-bef1-9e15a509e0c0)
+<img width="500px" src="https://github.com/aceld/kis-flow/assets/7778936/197df667-236a-43fc-bef1-9e15a509e0c0" />
 
 ### FaaS Function Prototype
 
