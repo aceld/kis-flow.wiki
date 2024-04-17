@@ -35,7 +35,7 @@ type BaseFunction struct {
 * P: The previous Function in the stream.
 
 
-## Function Mode
+## 1. Function Mode
 
 | Function Mode | Meaning                                                                                          |
 | ------------- | ------------------------------------------------------------------------------------------------ |
@@ -56,9 +56,9 @@ A Function will be assigned a Mode, which currently does not have a practical ro
 
 
 
-## Function Config
+## 2. Function Config
 
-### YAML File Config
+### 2.1 YAML File Config
 
 ```yaml
 kistype: func
@@ -81,7 +81,7 @@ option:
 * option: Optional parameters.
 * default_params: Default parameters carried by the current Function, which developers can retrieve during the Function scheduling process.
 
-## New Function Config
+## 3. New Function Config
 ```go
 import "github.com/aceld/kis-flow/config"
 ```
@@ -121,7 +121,7 @@ type KisFuncOption struct {
 }
 ```
 
-## Function Interface
+## 4. Function Interface
 ```go
 // Function is the basic computing module for streaming computation. KisFunction is a basic logical computing unit for streaming computation,
 //             any number of KisFunctions can be combined into a KisFlow
@@ -168,12 +168,12 @@ type Function interface {
 }
 ```
 
-## Function & FaaS
+## 5. Function & FaaS
 FaaS is a computational callback method function bound to a Function. The relationship between FaaS and Function is:
 
 <img width="500px" src="https://github.com/aceld/kis-flow/assets/7778936/197df667-236a-43fc-bef1-9e15a509e0c0" />
 
-### FaaS Function Prototype
+### 5.1 FaaS Function Prototype
 
 ```go
 type FaaS func(context.Context, Flow, ...interface{}) error
@@ -234,7 +234,7 @@ func AvgStuScore(ctx context.Context, flow kis.Flow, rows []*AvgStuScoreIn) erro
 }
 ```
 
-### Register FaaS
+### 5.2 Register FaaS
 Registering FaaS can only be executed once in a process.
 
 ```go
@@ -262,7 +262,7 @@ option:
         country: China
 ```
 
-### Retrieve Function Configuration Information in FaaS
+### 5.3 Retrieve Function Configuration Information in FaaS
 > faas_stu_score_avg.go
 ```go
 package main
@@ -300,7 +300,7 @@ func AvgStuScore(ctx context.Context, flow kis.Flow, rows []*AvgStuScoreIn) erro
 	return nil
 }
 ```
-### Retrieve Function Instance in FaaS
+### 5.5 Retrieve Function Instance in FaaS
 Get Function Instance
 
 > faas_stu_score_avg.go
